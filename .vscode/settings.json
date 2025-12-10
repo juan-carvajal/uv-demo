@@ -1,0 +1,7 @@
+ {
+      "markdown.marp.themes": [
+          //...
+          "https://raw.githubusercontent.com/mikael-ros/neobeam/main/css/neobeam.css"
+          //...
+      ]
+  }
